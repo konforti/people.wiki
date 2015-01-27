@@ -13,10 +13,11 @@ _CURL uses the -u flag to pass basic auth credentials (adding a colon after your
 
 ## METHODS
 ### People
+_List all people_
 **Definition**
 ```bash
 http://localhost:3000/api/v1/people
-```bash
+```
 
 **Example Request**
 ```bash
@@ -60,5 +61,70 @@ $ curl http://localhost:3000/api/v1/people \
         "page": 1,
         "sort": "_id"
     }
+}
+```
+
+_Retrieve a person_
+**Definition**
+```bash
+http://localhost:3000/api/v1/people/:id
+```
+
+**Example Request**
+```bash
+$ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/ \
+   -u sk_A6D8FC87413B789E4E9E86FAC43A2:
+```
+
+**Example Response**
+```js
+{
+    "_id": "54c0f152615af0970ae143a4",
+    "email": "john@email.com",
+    "isActive": "yes",
+    "resetPasswordExpires": "",
+    "resetPasswordToken": "",
+    "username": "john",
+    "search": [
+        "john",
+        "john@email.com"
+    ],
+    "timeCreated": "2015-01-27T14:07:44.647Z",
+    "verificationToken": "",
+    "isVerified": "",
+    "notes": [
+        {
+            "_id": "54c238dbb64d8f3253b566ef",
+            "userCreated": {
+                "id": "54c0f152615af0970ae143a4",
+                "time": "2015-01-23T12:04:43.523Z",
+                "name": "admin"
+            },
+            "data": "Very important note"
+        },
+        {
+            "_id": "54c238f6b64d8f3253b566f0",
+            "userCreated": {
+                "id": "54c0f152615af0970ae143a4",
+                "time": "2015-01-23T12:05:10.239Z",
+                "name": "admin"
+            },
+            "data": "Don't forget"
+        }
+    ],
+    "statusLog": [],
+    "status": {
+        "name": "Happy"
+    },
+    "roles": [
+        {
+            "_id": "editor",
+            "name": "Editor"
+        },
+        {
+            "_id": "writer",
+            "name": "writer"
+        }
+    ]
 }
 ```
