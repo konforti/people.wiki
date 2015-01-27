@@ -34,3 +34,23 @@ $ mongo
 
 * Checkout: [http://localhost:3000](http://localhost:3000)
 * Reset your password to set a password (be sure the email you entered is right)
+
+Peaople.js
+------------
+* Load the people.js script on your website clien side, add a script tag just before the </body> close tag.
+* Include a <div> element with 'people-dash' ID, where you want the register/login/user-block to appear.
+* You can load the people.css file for basic styling to the block.
+
+It can be look something like this:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" type="text/css" href="http://localhost/people/embed/people.css">
+</head>
+<body>
+  <div id='people-dash'></div>
+  <script src="http://localhost/people/embed/people.js"></script>
+</body>
+</html>
+```
