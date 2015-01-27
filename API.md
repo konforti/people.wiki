@@ -142,7 +142,7 @@ $ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/ \
 ```bash
 GET http://localhost:3000/api/v1/people/current/:sid
 ```
-__sid = session ID name:__ people_sid __from cookies.__
+_sid = session ID name: **people_sid** from cookies._
 
 **Example Request**
 ```bash
