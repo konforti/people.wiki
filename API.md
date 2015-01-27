@@ -1,6 +1,8 @@
 # API
 ## API Endpoint
+```bash
 http://localhost:3000/api/
+```
 
 ## Authentication
 Example Request:
@@ -13,7 +15,7 @@ _CURL uses the -u flag to pass basic auth credentials (adding a colon after your
 
 ## METHODS
 ### People
-_List all people_
+**_List all people_**
 ***
 
 **Definition**
@@ -66,7 +68,7 @@ $ curl http://localhost:3000/api/v1/people \
 }
 ```
 
-_Retrieve a person_
+**_Retrieve a person_**
 ***
 
 **Definition**
