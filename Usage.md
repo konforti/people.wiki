@@ -3,10 +3,10 @@
 Yet, complete, powerful & secure following best practice & best security. 
 
 Instead of think, configure and write a user management logic over again,
-just install People somewhere on your server or on another server and you got all that you need.
+just install **People** somewhere on your server or on another server and you got all that you need.
 
 _Advantages:_
-* You can use it with any system or language
+* Use it with any system or language
 * Easy to accomplish multi-device system
 * Move your entire users system to your new site or app
 * Rewrite your system with no concerns
