@@ -37,7 +37,8 @@ $ mongo
 
 People.js
 ------------
-* Load the people.js script on your website clien side, add a script tag just before the body close tag.
+Set people.js on your website clien side.
+* Load the people.js script, add the script tag just before the body close tag.
 * Include a div element with 'people-dash' ID, where you want the register/login/user-block to appear.
 * You can load the people.css file for basic styling to the block.
 
