@@ -14,7 +14,9 @@ _CURL uses the -u flag to pass basic auth credentials (adding a colon after your
 ## METHODS
 ### People
 **Definition**
+```bash
 http://localhost:3000/api/v1/people
+```bash
 
 **Example Request**
 ```bash
@@ -22,8 +24,8 @@ $ curl http://localhost:3000/api/v1/people \
    -u sk_A6D8FC87413B789E4E9E86FAC43A2:
 ```
 
-```js
 **Example Response**
+```js
 {
     "data": [
         {
