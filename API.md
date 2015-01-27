@@ -6,7 +6,7 @@ http://localhost:3000/api/
 # Authentication
 Example Request:
 ```bash
-$ curl http://localhost:3000/api/v1/people \
+$ curl http://localhost:3000/api/v1/people/ \
    -u sk_A6D8FC87413B789E4E9E86FAC43A2:
 ```
 _Use your secret_key from the  confog.js file._
@@ -19,12 +19,12 @@ _CURL uses the -u flag to pass basic auth credentials (adding a colon after your
 
 **Definition**
 ```bash
-GET http://localhost:3000/api/v1/people
+GET http://localhost:3000/api/v1/people/
 ```
 
 **Example Request**
 ```bash
-$ curl http://localhost:3000/api/v1/people \
+$ curl http://localhost:3000/api/v1/people/ \
    -u sk_A6D8FC87413B789E4E9E86FAC43A2:
 ```
 
@@ -72,7 +72,7 @@ $ curl http://localhost:3000/api/v1/people \
 
 **Definition**
 ```bash
-GET http://localhost:3000/api/v1/people/:id
+GET http://localhost:3000/api/v1/people/:id/
 ```
 
 **Example Request**
@@ -139,7 +139,7 @@ $ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/ \
 
 **Definition**
 ```bash
-GET http://localhost:3000/api/v1/people/current/:sid
+GET http://localhost:3000/api/v1/people/current/:sid/
 ```
 _sid = session ID name: **people_sid** from cookies._
 
@@ -207,7 +207,7 @@ $ curl http://localhost:3000/api/v1/people/current/Tb5sXrRcsWziYaghhn6Ltyl2CGzLD
 
 **Definition**
 ```bash
-PUT http://localhost:3000/api/v1/people/:id
+PUT http://localhost:3000/api/v1/people/:id/
 ```
 
 **Example Request**
@@ -275,12 +275,12 @@ $ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/ \
 
 **Definition**
 ```bash
-POST http://localhost:3000/api/v1/people/:id/roles
+POST http://localhost:3000/api/v1/people/:id/roles/
 ```
 
 **Example Request**
 ```bash
-$ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/roles \
+$ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/roles/ \
    -u sk_A6D8FC87413B789E4E9E86FAC43A2: \
    -d role="editor"
 ```
@@ -336,18 +336,19 @@ $ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/roles \
         }
     ]
 }
+```
 
 ### _Remove a role from a user_
 ***
 
 **Definition**
 ```bash
-DELETE http://localhost:3000/api/v1/people/:id/roles/:role
+DELETE http://localhost:3000/api/v1/people/:id/roles/:role/
 ```
 
 **Example Request**
 ```bash
-$ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/roles/writer \
+$ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/roles/writer/ \
    -u sk_A6D8FC87413B789E4E9E86FAC43A2: \
    -X DELETE
 ```
@@ -399,3 +400,103 @@ $ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/roles/writer
         }
     ]
 }
+```
+
+## Roles
+### _List all roles_
+***
+
+**Definition**
+```bash
+GET http://localhost:3000/api/v1/roles/
+```
+
+**Example Request**
+```bash
+$ curl http://localhost:3000/api/v1/roles/ \
+   -u sk_A6D8FC87413B789E4E9E86FAC43A2:
+```
+
+**Example Response**
+```js
+{
+    "data": [
+        {
+            "_id": "root",
+            "name": "Root"
+        },
+        {
+            "_id": "writer",
+            "name": "writer"
+        }
+    ],
+    "pages": {
+        "current": 1,
+        "prev": 0,
+        "hasPrev": false,
+        "next": 0,
+        "hasNext": false,
+        "total": 1
+    },
+    "items": {
+        "begin": 1,
+        "end": 2,
+        "total": 2
+    },
+    "filters": {
+        "name": "",
+        "limit": 20,
+        "page": 1,
+        "sort": "_id"
+    }
+}
+```
+
+### _Retrieve existing role_
+***
+
+**Definition**
+```bash
+GET http://localhost:3000/api/v1/roles/:rid/
+```
+
+**Example Request**
+```bash
+$ curl http://localhost:3000/api/v1/roles/editor/ \
+   -u sk_A6D8FC87413B789E4E9E86FAC43A2:
+```
+
+**Example Response**
+```js
+{
+    "data": [
+        {
+            "_id": "editor",
+            "name": "Editor"
+        },
+        {
+            "_id": "writer",
+            "name": "writer"
+        }
+    ],
+    "pages": {
+        "current": 1,
+        "prev": 0,
+        "hasPrev": false,
+        "next": 0,
+        "hasNext": false,
+        "total": 1
+    },
+    "items": {
+        "begin": 1,
+        "end": 2,
+        "total": 2
+    },
+    "filters": {
+        "name": "",
+        "limit": 20,
+        "page": 1,
+        "sort": "_id"
+    }
+}
+```
