@@ -67,7 +67,7 @@ $ curl http://localhost:3000/api/v1/people \
 }
 ```
 
-**_Retrieve a person_**
+### _Retrieve a person_
 ***
 
 **Definition**
@@ -134,7 +134,7 @@ $ curl http://localhost:3000/api/v1/people/54c0f152615af0970ae143a4/ \
 }
 ```
 
-**_Retrieve current user_**
+### _Retrieve current user_
 ***
 
 **Definition**
@@ -202,7 +202,7 @@ $ curl http://localhost:3000/api/v1/people/current/Tb5sXrRcsWziYaghhn6Ltyl2CGzLD
 }
 ```
 
-**_Update a person_**
+### _Update a person_
 ***
 
 **Definition**
