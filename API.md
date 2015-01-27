@@ -1,10 +1,9 @@
-# API
-## API Endpoint
+# API Endpoint
 ```bash
 http://localhost:3000/api/
 ```
 
-## Authentication
+# Authentication
 Example Request:
 ```bash
 $ curl http://localhost:3000/api/v1/people \
@@ -13,9 +12,9 @@ $ curl http://localhost:3000/api/v1/people \
 _Use your secret_key from the  confog.js file._
 _CURL uses the -u flag to pass basic auth credentials (adding a colon after your API key will prevent it from asking you for a password)._
 
-## METHODS
-### People
-**_List all people_**
+# METHODS
+## People
+### _List all people_
 ***
 
 **Definition**
