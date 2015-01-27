@@ -1,4 +1,4 @@
-# Usage
+# Usages
 **People** aim to be simple, easy to use, stand alone users management system.
 Yet, complete, powerful & secure following best practice & best security. 
 
