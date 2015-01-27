@@ -469,34 +469,8 @@ $ curl http://localhost:3000/api/v1/roles/editor/ \
 **Example Response**
 ```js
 {
-    "data": [
-        {
-            "_id": "editor",
-            "name": "Editor"
-        },
-        {
-            "_id": "writer",
-            "name": "writer"
-        }
-    ],
-    "pages": {
-        "current": 1,
-        "prev": 0,
-        "hasPrev": false,
-        "next": 0,
-        "hasNext": false,
-        "total": 1
-    },
-    "items": {
-        "begin": 1,
-        "end": 2,
-        "total": 2
-    },
-    "filters": {
-        "name": "",
-        "limit": 20,
-        "page": 1,
-        "sort": "_id"
-    }
+    "_id": "editor",
+    "permissions": ["can edit post"],
+    "name": "editor"
 }
 ```
