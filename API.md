@@ -142,6 +142,7 @@ $ curl http://localhost:3000/api/v1/persons/54c0f152615af0970ae143a4/ \
 GET http://localhost:3000/api/v1/persons/current/:sid/
 ```
 _sid = session ID name: **people_sid** from cookies._
+_Be sure to encode the sid value in the request._
 
 **Example Request**
 ```bash
