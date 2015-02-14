@@ -57,7 +57,7 @@ It can be look something like this:
       people.init({url: 'http://localhost:3000'});
     };
   </script>
-  <script src="http://localhost/people/embed/people.js"></script>
+  <script src="http://localhost:3000/embed/people.js"></script>
 </body>
 </html>
 ```
