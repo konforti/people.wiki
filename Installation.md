@@ -50,8 +50,8 @@ It can be look something like this:
   <link rel="stylesheet" type="text/css" href="http://localhost/people/embed/people.css">
 </head>
 <body>
-  <div id='ppl-login'></div>
-  <div id='ppl-user'></div>
+  <div id='ppl-login-block'></div>
+  <div id='ppl-user-block'></div>
   <script>
     window.onload = function() {
       people.init({url: 'http://localhost:3000'});
