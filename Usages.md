@@ -25,13 +25,15 @@ _Clear and intuitive full control admin panel_
 ### People.js:
 _Full features pre-session flow with one line._
 * User login
-* User register 
+* User register
+* Social login
 * Welcome email
-* Forgot password flow
+* Email verification
+* Forgot password workflow
 * Reset password
-* Set session cookies
 * Logout
-* Easy customization
+* User block
+* User profile
 
 ### API:
 _A post-session server side API to get full view on your users._
