@@ -4,3 +4,4 @@
 * [API](https://github.com/konforti/people/wiki/API)
 * Login flow
 * [People.js] (https://github.com/konforti/people/wiki/People.js)
+* [Hooks & Rules](https://github.com/konforti/people/wiki/Hooks-&-Rules)
