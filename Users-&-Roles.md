@@ -1,3 +1,4 @@
+# Users
 **Users have 4 basic fields:**
 * id: Auto assignment on user creation
 * username: The name or alias of the user in the system
@@ -13,6 +14,8 @@ exports.fields = [
 ```
 
 You can assign roles to a user.<br />
+
+# Roles
 **Roles have 2 fields:**
 * id: Auto assignment on role creation
 * name: The role human name.
