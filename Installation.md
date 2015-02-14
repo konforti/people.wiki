@@ -50,7 +50,13 @@ It can be look something like this:
   <link rel="stylesheet" type="text/css" href="http://localhost/people/embed/people.css">
 </head>
 <body>
-  <div id='people-dash'></div>
+  <div id='ppl-login'></div>
+  <div id='ppl-user'></div>
+  <script>
+    window.onload = function() {
+      people.init({url: 'http://localhost:3000'});
+    };
+  </script>
   <script src="http://localhost/people/embed/people.js"></script>
 </body>
 </html>
