@@ -52,10 +52,19 @@ It can be look something like this:
 <body>
   <div id='ppl-login'></div>
   <div id='ppl-user'></div>
+  <div id='ppl-profile'></div>
   <script>
-    window.onload = function() {
-      people.init({url: 'http://localhost:3000'});
-    };
+    var options = { // Defaults.
+    url: 'http://localhost:3000',
+    loginID: 'ppl-login',
+    profileID: 'ppl-profile',
+    userBlockID: 'ppl-user'
+  }
+  
+  var people = new People(options);
+  people.userBlock();
+  people.loginBlock({form: 'register'}); // forms: login(default), register, forgot, reset
+  people.userProfile();
   </script>
   <script src="http://localhost:3000/embed/people.js"></script>
 </body>
