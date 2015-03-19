@@ -13,7 +13,7 @@ Installation
 ------------
 
 ```bash
-$ git clone git@github.com/konforti/people.git
+$ git clone git@github.com/konforti/people
 $ cd people
 $ npm install
 $ bower install
