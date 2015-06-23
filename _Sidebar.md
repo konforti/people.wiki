@@ -1,5 +1,1 @@
-* [Usages](https://github.com/konforti/people/wiki/Usages)
-* [Installation](https://github.com/konforti/people/wiki/Installation)
-* [User Roles](https://github.com/konforti/people/wiki/Users-&-Roles)
-* [Login workflow](https://github.com/konforti/people/wiki/Login-workflow)
-* [Rules](https://github.com/konforti/people/wiki/Rules)
+ 
