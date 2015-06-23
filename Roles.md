@@ -1,4 +1,4 @@
-# User Roles
+# Roles
 **Role object have 2 fields:**
 * id: Auto assignment on role creation
 * name: The role human name.
