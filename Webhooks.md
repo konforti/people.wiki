@@ -1,34 +1,11 @@
-# Hooks
-Hooks are event in the system which you can register to.<br>
-**Available hooks:**
-* `afterUserCreated`
-* `afterUserLogin`
-```js
-var hooks = req.hooks;
-hooks.on('afterUserCreated', function(user) {
-  // Do somwthing with user.
-});
-```
-
-# Rules
-Rules is an **event - condition - action** mechanism.<br>
-Usally a rule will be use a hook as a trigger.<br>
-The system's rules are in the `/rules.js` file, where you can expend it.
-
 # Webhooks
-Webhooks is a mechanism which let you send server to serve notification apon events.
+Webhooks is a mechanism which let you send server to serve notification upon events.
 Webhook can be an action of a rule.<br>
-For example:
-```js
-var hooks = req.hooks;
-hooks.on('afterUserCreated', function(user) {
-  hooks.webhook(user);
-});
-```
-This will send a post request to an endpoint you specify on each user creation, and deliver the new user object.<br>
-To specify a webkooks endpoint, apply the path string to the `webhooksURL` parameter in the config file.
+See the rules section at the admin section.
 
-### Receiving a Webhook Notification
+To specify a webkooks endpoint, apply the path string in the setting page at the admin section.
+
+### Receiving a Webhook Notification on your server
 **PHP**
 ```php
 // Retrieve the request's body and parse it as JSON
