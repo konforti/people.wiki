@@ -29,7 +29,7 @@ Initial Setup
 $ mongo
 > use people; #your mongo db name
 > db.roles.insert({ _id: 'root', name: 'Root' });
-> db.users.save({ username: 'admin', isActive: 'yes', email: 'admin@email.com', roles: ['root'] });
+> db.users.save({ username: 'admin', mode: 'on', email: 'admin@email.com', roles: ['root'] });
 ```
 
 * Checkout: [http://localhost:3000](http://localhost:3000)
