@@ -19,8 +19,6 @@ $ npm install
 $ mv ./config.example.js ./config.js #set credentials
 $ npm start
 ```
-You need a few records in the database to start using the user system.
-Run these commands on mongo.  __Obviously you should use your email address.__
 
 Initial Setup
 ------------
