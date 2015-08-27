@@ -16,21 +16,12 @@ Installation
 $ git clone git@github.com/konforti/people
 $ cd people
 $ npm install
-$ bower install
 $ mv ./config.example.js ./config.js #set credentials
-$ grunt
+$ npm start
 ```
 You need a few records in the database to start using the user system.
 Run these commands on mongo.  __Obviously you should use your email address.__
 
 Initial Setup
 ------------
-```bash
-$ mongo
-> use people; #your mongo db name
-> db.roles.insert({ _id: 'root', name: 'Root' });
-> db.users.save({ username: 'admin', mode: 'on', email: 'admin@email.com', roles: ['root'] });
-```
-
-* Checkout: [http://localhost:3000](http://localhost:3000)
-* Reset your password to set a password (be sure the email you entered is right)
+Goto: [http://localhost:3000/install](http://localhost:3000/install)
